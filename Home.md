@@ -1,6 +1,6 @@
-Cathedrals Among the Stars
+# Cathedrals Among the Stars
 
-Settling Ice Worlds, Inhabiting The Stars
+## Settling Ice Worlds, Inhabiting The Stars
 
 Scientific outposts to explore habitable terrains and exoplanet analogs.
 
