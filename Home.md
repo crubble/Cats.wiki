@@ -19,9 +19,9 @@ Each destination has an industrial habitation base ( usually and icy body ) pair
 
 ## Parent Body - Habitation / Science
 
-* Earth    - EM L2     / Luna
-* Mars     - Mars     / Mars
-* Ceres    - Ceres     / Asteroids
-* Jupiter  - Calisto   / Europa
-* Saturn   - Enceladus / Titan
-* Planet 9 - TBD       / Planet 9
+* [Earth](https://github.com/crubble/Cats/wiki/Earth)    - EM L2     / Luna
+* [Mars](https://github.com/crubble/Cats/wiki/Mars)     - Mars     / Mars
+* [Ceres](https://github.com/crubble/Cats/wiki/Ceres)    - Ceres     / Asteroids
+* [Jupiter](https://github.com/crubble/Cats/wiki/Jupiter)  - Calisto   / Europa
+* [Saturn](https://github.com/crubble/Cats/wiki/Saturn)   - Enceladus / Titan
+* [Planet 9](https://github.com/crubble/Cats/wiki/Planet-9) - TBD       / Planet 9
