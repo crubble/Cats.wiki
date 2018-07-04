@@ -1,5 +1,10 @@
 # Cathedrals Among the Stars
 
+
+[Cathedrals Among The Stars](https://github.com/crubble/Cats/wiki) is about Human activities : exploration and habitation
+
+[Ocean Worlds](https://github.com/crubble/oceanWorlds/wiki) is about science and astrobiology
+
 ## Settling Ice Worlds, Inhabiting The Stars
 
 Scientific outposts to explore habitable terrains and exoplanet analogs.
