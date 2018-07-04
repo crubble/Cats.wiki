@@ -15,10 +15,12 @@ In this environment, settling Saturn ( and the rest of the Solar System) is now 
 
 In the Middle Ages people built cathedrals that took hundreds of years and multiple generations to complete. I think in the 21st century we can find some dedicated spacers willing to work on cathedrals among the stars for their grandchildren and great grandchildren will live and work in.
 
-## Workflow Kanbans
+Each destination has an industrial habitation base ( usually and icy body ) paired with a science exploration target.
 
-* 01 - Clippings  - [Kanban](https://github.com/crubble/Cats/projects/1)
-* 02 - Create Type Data - [Kanban](https://github.com/crubble/Cats/projects/2)
-* 03 - Assign Theme(s) - [Kanban](https://github.com/crubble/Cats/projects/3)
-* 04 - Update Wiki(s) - [Kanban](https://github.com/crubble/Cats/projects/4)
-* 05 - Create Posts - [Kanban](https://github.com/crubble/Cats/projects/5)
+* Parent Body - Habitation / Science
+
+* Earth    - EM L2     / Luna
+* Mars     - Ceres     / Mars
+* Jupiter  - Calisto   / Europa
+* Saturn   - Enceladus / Titan
+* Planet 9 - TBD       / Planet 9
