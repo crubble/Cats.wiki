@@ -3,6 +3,7 @@
 ### Lunar Surface Activities - [Page](https://github.com/crubble/Cats/wiki/Lunar-Surface-Activities)
 
 * Lunar Robotic Village ConOps
+* MER-PRIME ConOps
 * MER-PRIME - North
 * MER-PRIME - South
 
