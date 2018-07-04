@@ -1,1 +1,1 @@
-Welcome to the Cats wiki!
+Welcome to the Cathedrals Among The Stars (Cats) wiki!
