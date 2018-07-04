@@ -26,7 +26,6 @@ Each destination has an industrial habitation base ( usually and icy body ) pair
 * [Saturn](https://github.com/crubble/Cats/wiki/Saturn)   - Enceladus / Titan
 * [Planet 9](https://github.com/crubble/Cats/wiki/Planet-9) - TBD       / Planet 9
 
-
 ## Human Role in Exploration and Settlement
 
 * [Explore](https://github.com/crubble/Cats/wiki/Explore)
