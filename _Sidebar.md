@@ -9,3 +9,9 @@
 * [Jupiter](https://github.com/crubble/Cats/wiki/Jupiter)  - Calisto   / Europa
 * [Saturn](https://github.com/crubble/Cats/wiki/Saturn)   - Enceladus / Titan
 * [Planet 9](https://github.com/crubble/Cats/wiki/Planet-9) - TBD       / Planet 9
+
+## Human Role
+
+* [Explore](https://github.com/crubble/Cats/wiki/Explore)
+* [Settle](https://github.com/crubble/Cats/wiki/Settle)
+* [Observe and Innovate](https://github.com/crubble/Cats/wiki/Observe-and-Innovate)
