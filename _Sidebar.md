@@ -1,6 +1,6 @@
 # [Kanbans]()
 
-## Parent Body
+## Parent Bodies
 
 * [Earth]()    - EM L2     / Luna
 * [Mars]()     - Mars     / Mars
