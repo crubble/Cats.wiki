@@ -25,3 +25,10 @@ Each destination has an industrial habitation base ( usually and icy body ) pair
 * [Jupiter](https://github.com/crubble/Cats/wiki/Jupiter)  - Calisto   / Europa
 * [Saturn](https://github.com/crubble/Cats/wiki/Saturn)   - Enceladus / Titan
 * [Planet 9](https://github.com/crubble/Cats/wiki/Planet-9) - TBD       / Planet 9
+
+
+## Human Role in Exploration and Settlement
+
+* [Explore](https://github.com/crubble/Cats/wiki/Explore)
+* [Settle](https://github.com/crubble/Cats/wiki/Settle)
+* [Observe and Innovate](https://github.com/crubble/Cats/wiki/Observe-and-Innovate)
