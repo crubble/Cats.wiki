@@ -11,7 +11,7 @@
 ### Lunar Gateway - [Page](https://github.com/crubble/Cats/wiki/Lunar-Gateway)
 
 * Cislunar ConOps
-* lunarCubes Orbital ConOps
+* lunarCubes Cislunar ConOps
 * Cislunar Transportation Systems
 * Cislunar Communications Systems
 * Scientific Opportunities in Cislunar Space
