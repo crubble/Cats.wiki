@@ -1,12 +1,6 @@
 ## MER-PRIME ConOps
 
-Moon
-Exploration
-Rover
-Polar
-Resource
-Mapping
-Expeditions 
+Moon Exploration Rover - Polar Resource Mapping Expeditions 
 
 ***
 
