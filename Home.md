@@ -20,7 +20,7 @@ Each destination has an industrial habitation base ( usually and icy body ) pair
 ## Parent Body - Habitation / Science
 
 * Earth    - EM L2     / Luna
-* Mars     - Ceres     / Mars
+* Mars     - Mars     / Mars
 * Ceres    - Ceres     / Asteroids
 * Jupiter  - Calisto   / Europa
 * Saturn   - Enceladus / Titan
