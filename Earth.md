@@ -1,8 +1,8 @@
 ## Earth    - EM L2     / Luna
 
-##MER - PRIME
+## MER - PRIME
 
-Lunar Gateway
+## Lunar Gateway
 
 * Cislunar Transportation Systems
 * Cislunar Communications Systems
