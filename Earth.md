@@ -4,7 +4,6 @@
 
 * Lunar Robotic Village ConOps
 * lunarCubes Surface ConOps
-
 * MER-PRIME ConOps
 * MER-PRIME - North
 * MER-PRIME - South
@@ -13,7 +12,6 @@
 
 * Cislunar ConOps
 * lunarCubes Orbital ConOps
-
 * Cislunar Transportation Systems
 * Cislunar Communications Systems
 * Scientific Opportunities in Cislunar Space
