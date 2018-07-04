@@ -5,5 +5,5 @@
 ### MER-PRIME
 
 * [MER-PRIME ConOps](https://github.com/crubble/Cats/wiki/MER-PRIME-ConOps)
-* [MER-PRIME - North](https://github.com/crubble/Cats/wiki/MER-PRIME--North)
-* [MER-PRIME - South](https://github.com/crubble/Cats/wiki/MER-PRIME--South)
+* [MER-PRIME - North](https://github.com/crubble/Cats/wiki/MER-PRIME---North)
+* [MER-PRIME - South](https://github.com/crubble/Cats/wiki/MER-PRIME---South)
