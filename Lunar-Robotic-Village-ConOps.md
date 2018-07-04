@@ -1,5 +1,5 @@
 ## Lunar Robotic Village ConOps
 
-* Message Plan
+* Message Platform
 * OV-1 infoGraphic
 * Back Page 
