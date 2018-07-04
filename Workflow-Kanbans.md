@@ -1,4 +1,3 @@
-
 ## Workflow Kanbans
 
 * 01 - Clippings  - [Kanban](https://github.com/crubble/Cats/projects/1)
