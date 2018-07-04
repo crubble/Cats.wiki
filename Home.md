@@ -17,7 +17,7 @@ In the Middle Ages people built cathedrals that took hundreds of years and multi
 
 Each destination has an industrial habitation base ( usually and icy body ) paired with a science exploration target.
 
-* Parent Body - Habitation / Science
+## Parent Body - Habitation / Science
 
 * Earth    - EM L2     / Luna
 * Mars     - Ceres     / Mars
