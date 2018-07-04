@@ -1,6 +1,5 @@
-[Home](https://github.com/crubble/Cats/wiki)
-
-[Kanbans](https://github.com/crubble/Cats/wiki/Workflow-Kanbans)
+* [Home](https://github.com/crubble/Cats/wiki)
+* [Kanbans](https://github.com/crubble/Cats/wiki/Workflow-Kanbans)
 
 ## Parent Bodies
 
