@@ -5,7 +5,7 @@
 
 [Ocean Worlds](https://github.com/crubble/oceanWorlds/wiki) is about science and astrobiology
 
-## Settling Ice Worlds, Inhabiting The Stars
+## Settling Ocean Worlds, Inhabiting The Stars
 
 Scientific outposts to explore habitable terrains and exoplanet analogs.
 
