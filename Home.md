@@ -21,6 +21,7 @@ Each destination has an industrial habitation base ( usually and icy body ) pair
 
 * Earth    - EM L2     / Luna
 * Mars     - Ceres     / Mars
+* Ceres    - Ceres     / Asteroids
 * Jupiter  - Calisto   / Europa
 * Saturn   - Enceladus / Titan
 * Planet 9 - TBD       / Planet 9
