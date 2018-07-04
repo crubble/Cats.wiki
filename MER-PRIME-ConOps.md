@@ -4,6 +4,6 @@ Moon Exploration Rover - Polar Resource Mapping Expeditions
 
 ***
 
-* Message Plan
+* Message Platform
 * OV-1 infoGraphic
 * Back Page 
